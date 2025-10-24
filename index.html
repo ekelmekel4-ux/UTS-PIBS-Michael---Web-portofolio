@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael's Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-left">
+      <img src="profil.jpeg" alt="Foto Michael" class="profile-pic">
+    </div>
+    <div class="header-right">
+      <h1>Michael's Portfolio</h1>
+      <p>Profil Mahasiswa • Universitas Pembangunan Jaya</p>
+    </div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <nav>
+      <ul id="menu-list">
+        <li><a href="#" class="active" onclick="showContent('beranda')">Beranda</a></li>
+        <li><a href="#" onclick="showContent('biodata')">Biodata</a></li>
+        <li><a href="#" onclick="showContent('pendidikan')">Pendidikan</a></li>
+        <li><a href="#" onclick="showContent('pengalaman')">Pengalaman</a></li>
+        <li><a href="#" onclick="showContent('keahlian')">Keahlian</a></li>
+        <li><a href="#" onclick="showContent('publikasi')">Publikasi</a></li>
+        <li><a href="#" onclick="showContent('galeri')">Galeri</a></li>
+      </ul>
+    </nav>
+
+    <!-- ===================== SECTION BERANDA ===================== -->
+    <section id="beranda" class="content-section">
+      <h2>Selamat Datang di Portofolio Saya!</h2>
+      <p>Halo, saya <strong>Michael</strong>, mahasiswa Universitas Pembangunan Jaya. Web ini berisi informasi seputar biodata, riwayat pendidikan, pengalaman, keahlian, publikasi, dan galeri aktivitas saya.</p>
+      <p>Gunakan menu di sebelah kiri untuk melihat setiap bagian.</p>
+    </section>
+
+    <!-- ===================== SECTION BIODATA ===================== -->
+    <section id="biodata" class="content-section" style="display:none;">
+      <h2>Biodata</h2>
+      <p><strong>Nama:</strong> Michael</p>
+      <p><strong>Tempat, Tanggal Lahir:</strong> Tangerang, 12 Juli 2004</p>
+      <p><strong>Jenis Kelamin:</strong> Laki-laki</p>
+      <p><strong>Agama:</strong> Kristen</p>
+      <p><strong>Alamat:</strong> Bintaro, Tangerang Selatan</p>
+      <p><strong>Email:</strong> ekelmekel4@gmail.com</p>
+      <p><strong>Status:</strong> Mahasiswa Sistem Informasi</p>
+    </section>
+
+    <!-- ===================== SECTION PENDIDIKAN ===================== -->
+    <section id="pendidikan" class="content-section" style="display:none;">
+      <h2>Riwayat Pendidikan</h2>
+      <div class="timeline">
+        <div class="item">
+          <h4>Universitas Pembangunan Jaya</h4>
+          <p><em>2023 - Sekarang</em> • S1 Sistem Informasi</p>
+        </div>
+        <div class="item">
+          <h4>SMA Tunas Indonesia</h4>
+          <p><em>2019 - 2022</em> • Jurusan IPS</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION PENGALAMAN ===================== -->
+    <section id="pengalaman" class="content-section" style="display:none;">
+      <h2>Pengalaman</h2>
+      <div class="job">
+        <h3>Barista • Onefifteen Coffee (2022 - Sekarang)</h3>
+        <ul>
+          <li>Mengelola operasional harian dan pelayanan pelanggan.</li>
+          <li>Melatih karyawan baru dan memastikan kualitas minuman tetap konsisten.</li>
+          <li>Membuat latte art dan mengembangkan menu seasonal.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION KEAHLIAN ===================== -->
+    <section id="keahlian" class="content-section" style="display:none;">
+      <h2>Keahlian</h2>
+      <div class="grid">
+        <div class="card">
+          <h4>Bahasa Pemrograman</h4>
+          <ul>
+            <li>Java</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Web Development</h4>
+          <ul>
+            <li>HTML & CSS</li>
+            <li>CodeIgniter 3</li>
+            <li>Responsive Design</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Soft Skills</h4>
+          <ul>
+            <li>Komunikasi</li>
+            <li>Manajemen Waktu</li>
+            <li>Kreativitas</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION PUBLIKASI ===================== -->
+    <section id="publikasi" class="content-section" style="display:none;">
+      <h2>Publikasi</h2>
+      <div class="pub-list">
+        <div class="pub-item">
+          <h4>Artikel: “Antara Script dan Frustrasi: Strategi Menghadapi Tantangan Coding”</h4>
+          <p><em>Dipublikasikan di Kumparan.com, 2024</em></p>
+          <p>Sebuah tulisan yang membahas bagaimana bahasa pemrograman sederhana dapat dibuat dengan bantuan AI. Artikel ini terinspirasi dari pengalaman pribadi sebagai barista dan PIC outlet.</p>
+          <a href="https://kumparan.com/michael-ekel/245mBn1nmPv" class="btn">Lihat Artikel</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION GALERI ===================== -->
+    <section id="galeri" class="content-section" style="display:none;">
+      <h2>Galeri Aktivitas & Proyek</h2>
+      <p>Berikut beberapa dokumentasi kegiatan, hasil kerja, dan momen berkesan selama perjalanan saya sebagai mahasiswa dan barista.</p>
+      <div class="gallery">
+        <div class="photo">
+          <img src="galeri1.jpeg" alt="Saat membuat latte art di Onefifteen Coffee">
+          <p class="caption">Latte Art Practice — Onefifteen Coffee</p>
+        </div>
+        <div class="photo">
+          <img src="galeri2.jpeg" alt="Project coding di kampus">
+          <p class="caption">Project Coding — Kampus UPJ</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ASIDE ===================== -->
+    <aside>
+      <h3>Hobi</h3>
+      <ul>
+        <li>Bulutangkis</li>
+        <li>Coding</li>
+        <li>Musik</li>
+        <li>Menulis</li>
+      </ul>
+    </aside>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-left">
+      <p><strong>Social Media:</strong></p>
+      <p>
+        <a href="https://www.instagram.com/chel.owx/">Instagram</a> |
+        <a href="https://x.com/razorpets">Twitter</a> |
+        <a href="https://www.linkedin.com/in/michael-4129a7257/">LinkedIn</a>
+      </p>
+    </div>
+
+    <div class="footer-center">
+      <p>© 2025 Michael. All Rights Reserved.</p>
+    </div>
+
+    <div class="footer-right">
+      <p><strong>Slogan:</strong></p>
+      <p>"Clean Code, Creative Mind."</p>
+    </div>
+  </footer>
+
+  <!-- ===================== SCRIPT ===================== -->
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('menu-list');
+
+  // Toggle burger menu
+  toggle.addEventListener('click', () => {
+    menu.classList.toggle('show');
+  });
+
+  // Fungsi untuk pindah section
+  function showContent(id) {
+    const sections = document.querySelectorAll('.content-section');
+    sections.forEach(s => s.style.display = 'none');
+    document.getElementById(id).style.display = 'block';
+
+    const links = document.querySelectorAll('nav a');
+    links.forEach(l => l.classList.remove('active'));
+    event.target.classList.add('active');
+
+    // ⬇️ Tutup menu otomatis setelah klik link (khusus mobile)
+    if (window.innerWidth <= 768) {
+      menu.classList.remove('show');
+    }
+  }
+</script>
+
+
+</body>
+</html>
